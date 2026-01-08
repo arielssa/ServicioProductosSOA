@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "TdocPgPjxw1ptIrKvtcm3YW7qRhuiesVJopL1+tuiMA=",
+  "Source": "ServicioProductosSOA",
+  "BasePath": "_content/ServicioProductosSOA",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
